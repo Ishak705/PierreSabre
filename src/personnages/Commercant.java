@@ -1,4 +1,4 @@
-package personnage;
+package personnages;
 
 public class Commercant  extends Humain{
 
@@ -10,7 +10,7 @@ public class Commercant  extends Humain{
 		int argentCommercant = getArgent();
 		
 		perdreArgent(argentCommercant);
-		System.out.println(parler() + "J’ai tout perdu! Le monde est trop injuste...");
+		System.out.println(parler() + "J’ai tout perdu ! Le monde est trop injuste...");
 		
 		return argentCommercant;
 	}

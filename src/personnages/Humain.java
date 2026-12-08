@@ -1,4 +1,4 @@
-package personnage;
+package personnages;
 
 public class Humain {
 	private String nom;
