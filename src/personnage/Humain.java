@@ -21,7 +21,7 @@ public class Humain {
 		return argentPossede;
 	}
 	
-	private String parler() {
+	protected String parler() {
 		return "(" + nom + ") - ";
 	}
 	
