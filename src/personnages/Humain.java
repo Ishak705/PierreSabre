@@ -32,7 +32,7 @@ public class Humain {
 	}
 	
 	public void direBonjour() {
-		parler("Bonjour ! je m'applle " + nom + " et j'aime boire du " + boissonFav);
+		parler("Bonjour ! je m'applle " + nom + " et j'aime boire du " + boissonFav + ".");
 	}	
 	
 	public void boire() {
