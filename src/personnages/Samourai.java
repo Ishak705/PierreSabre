@@ -12,7 +12,7 @@ public class Samourai extends Humain{
 	@Override
 	public void direBonjour() {
 		super.direBonjour();
-		parler("Je suis fier de servir le seigneur " + nomSeigneur);
+		parler("Je suis fier de servir le seigneur " + nomSeigneur + ".");
 	}
 	
 	

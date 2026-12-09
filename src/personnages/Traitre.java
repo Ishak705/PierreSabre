@@ -51,7 +51,7 @@ public class Traitre extends Samourai{
 			perdreArgent(don);
 			
 			String nom = getNom();
-			parler("Merci " + nom + " .Vous êtes quelqu'un de bien.");
+			parler("Merci " + nom + ". Vous êtes quelqu'un de bien.");
 			
 			if (niveauTraitrise > 1) {
 				niveauTraitrise--;

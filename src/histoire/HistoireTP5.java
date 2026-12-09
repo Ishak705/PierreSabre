@@ -1,6 +1,7 @@
 package histoire;
 
 import personnages.Commercant;
+import personnages.GrandMere;
 import personnages.Ronin;
 import personnages.Samourai;
 import personnages.Traitre;
@@ -16,7 +17,7 @@ public class HistoireTP5 {
 		 Ronin roro = new Ronin("Roro", "shochu", 60);
 		 Samourai akimoto = new Samourai("Miyamoto", "Akimoto", "saké", 80);
 		 Traitre masako = new Traitre("Miyamoto", "Masako", "whisky", 100);
-
+		 GrandMere grandMere = new GrandMere("Grand-Mère", 10);
 		 
 		 marco.faireConnaissanceAvec(roro);
 		 marco.faireConnaissanceAvec(yaku);
@@ -45,5 +46,14 @@ public class HistoireTP5 {
 		 masako.faireConnaissanceAvec(yaku);
 		 masako.faireLeGentil();
 		 masako.faireConnaissanceAvec(roro);
+		 System.out.println("");
+		 
+		 grandMere.faireConnaissanceAvec(akimoto);
+		 grandMere.faireConnaissanceAvec(yaku);
+		 grandMere.faireConnaissanceAvec(masako);
+		 grandMere.faireConnaissanceAvec(kumi);
+		 grandMere.faireConnaissanceAvec(marco);
+		 grandMere.faireConnaissanceAvec(chonin);
+		 grandMere.ragoter();
 	}
 }

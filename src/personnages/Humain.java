@@ -63,7 +63,7 @@ public class Humain {
 		this.memoriser(humain);
 	}
 	
-	private void memoriser(Humain humain) {
+	protected void memoriser(Humain humain) {
 		if (nbConnaissance == MEROIRE_MAX) {
 			for (int i = 1; i < nbConnaissance; i++) {
 				memoire[i-1] = memoire[i];
